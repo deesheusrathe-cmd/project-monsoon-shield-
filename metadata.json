@@ -1,0 +1,6 @@
+{
+  "name": "Project Monsoon Shield",
+  "description": "Jabalpur monsoon flood prediction, waterlogging map, AI photo hazard verification, rainfall risk updates, warning alerts, and emergency help portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
